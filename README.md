@@ -127,7 +127,7 @@ npm run preview  # Preview the production build locally
 
 ## GitHub Repository
 
-> **[https://github.com/your-username/university-lms](https://github.com/your-username/university-lms)**  
+> **[https://github.com/Belrouge/university-lms](https://github.com/Belrouge/university-lms)**  
 > *(Replace with your actual repository URL after pushing)*
 
 ### To push to GitHub:
@@ -135,7 +135,7 @@ npm run preview  # Preview the production build locally
 git init
 git add .
 git commit -m "Initial commit: EduSphere University LMS"
-git remote add origin https://github.com/your-username/university-lms.git
+git remote add origin https://github.com/Belrouge/university-lms.git
 git push -u origin main
 ```
 
